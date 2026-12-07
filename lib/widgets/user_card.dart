@@ -1,11 +1,16 @@
 import 'package:flutter/material.dart';
 import '../models/user.dart';
 
-/// Widget untuk menampilkan satu kartu user.
 class UserCard extends StatelessWidget {
   final User user;
   final VoidCallback? onTap;
-  const UserCard({super.key, required this.user, this.onTap});
+
+  const UserCard({
+    super.key,
+    required this.user,
+    this.onTap,
+  });
+
   @override
   Widget build(BuildContext context) {
     return Card(
